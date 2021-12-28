@@ -3,7 +3,6 @@
   - [🔥 &nbsp;Final App View](https://github.com/ssumniee/tennis-note/wiki/Final-App-View)
   - [🔨 &nbsp;Tech Stack](https://github.com/ssumniee/tennis-note/wiki/Tech-Stack)
 
----
 
 ### SOFTWARE REQUIREMENT
 
