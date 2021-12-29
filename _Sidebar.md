@@ -1,6 +1,8 @@
 ### PROJECT
   - [🎾 &nbsp;테니스노트](https://github.com/ssumniee/tennis-note/wiki)
 
+  - [➡️ &nbsp;플로우 차트](https://github.com/ssumniee/tennis-note/wiki/User-Flow-Chart)
+
   - [🔥 &nbsp;Final App View](https://github.com/ssumniee/tennis-note/wiki/Final-App-View)
 
   - [🔨 &nbsp;Tech Stack](https://github.com/ssumniee/tennis-note/wiki/Tech-Stack)
