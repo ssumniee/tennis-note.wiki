@@ -3,7 +3,7 @@
 
   - [🔥 &nbsp;Final App View](https://github.com/ssumniee/tennis-note/wiki/Final-App-View)
 
-  - [➡️ &nbsp;Flow Chart](https://github.com/ssumniee/tennis-note/wiki/User-Flow-Chart)
+  - [➡️ &nbsp;Flow Chart](https://github.com/ssumniee/tennis-note/wiki/Flow-Chart)
 
   - [🔨 &nbsp;Tech Stack](https://github.com/ssumniee/tennis-note/wiki/Tech-Stack)
 
