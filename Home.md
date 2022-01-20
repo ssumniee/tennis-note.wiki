@@ -19,6 +19,6 @@
 
 <br>
 
-## [테니스노트 바로가기 🔗](https://tennisnote.info)
+## [테니스노트 살펴보기 🔗](https://github.com/ssumniee/tennis-note/wiki/Final-App-View)
 
 
